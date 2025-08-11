@@ -1,0 +1,31 @@
+{
+  "project_info": {
+    "project_number": "66566320048",
+    "project_id": "asteroids-ed203",
+    "storage_bucket": "asteroids-ed203.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:66566320048:ios:95b300fa28a1d0821df075",
+        "android_client_info": {
+          "package_name": "com.dan.asteroids"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKMwYIEJ_7DSstG07yDcWt0KvU_QZlowk"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 0
+        },
+        "appinvite_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
